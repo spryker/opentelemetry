@@ -69,7 +69,7 @@ class SprykerInstrumentationBootstrap
     /**
      * @var string Version of the instrumentation. Must be equal to the release version. This version is shown in the traces.
      */
-    public const INSTRUMENTATION_VERSION = '1.24.1';
+    public const INSTRUMENTATION_VERSION = '1.25.0';
 
     /**
      * @var string Default span name placeholder for root spans. By default the first placeholder is for HTTP method and the second one for the route.
@@ -89,7 +89,7 @@ class SprykerInstrumentationBootstrap
     /**
      * @var string Attribute to mark a span as a root span. Required as the span that is considered as root, can be a child span if the trace is collected from multiple services, e.g. Yves call to Zed.
      */
-    protected const ROOT_ATTRIBUTE = 'spr.root';
+    public const ROOT_ATTRIBUTE = 'spr.root';
 
     /**
      * @var string Attribute to store the number of spans in the trace.
